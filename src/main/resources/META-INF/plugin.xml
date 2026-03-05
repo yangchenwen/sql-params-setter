@@ -7,7 +7,7 @@
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.SqlParamsSetter</resource-bundle>
+    <resource-bundle>messages.SqlParamsSetterBundle</resource-bundle>
 
     <description><![CDATA[
       <p>
@@ -38,62 +38,44 @@
     ]]></description>
 
     <change-notes><![CDATA[
-       <p><b>v1.1</b>
-      <ul>
-        <li>New version for build 203.3645.34 or newer</li>
-        <li>Fix a bug</li>
-      </ul>
-     </p>
-     <p><b>v1.0.3</b>
-      <ul>
-        <li>Fix Bug: Crash when params contains "null".</li>
-      </ul>
+      <p><b>v1.2.0</b>
+        <ul>
+          <li>Refactored project based on intellij-platform-plugin-template v2.4.1</li>
+          <li>Added support for LocalDate, LocalDateTime, and LocalTime types</li>
+          <li>Added i18n internationalization</li>
+        </ul>
+      </p>
+
+      <p><b>v1.1</b>
+        <ul>
+          <li>New version for build 203.3645.34 or newer</li>
+          <li>Fix a bug</li>
+        </ul>
      </p>
 
-     <p><b>v1.0.2</b>
-      <ul>
-        <li>Fix Bug: Params setting is not functional.</li>
-      </ul>
-     </p>
+      <p><b>v1.0.3</b>
+        <ul>
+          <li>Fix Bug: Crash when params contains "null".</li>
+        </ul>
+      </p>
 
-     <p><b>v1.0.1</b>
-      <ul>
-        <li>Using Hibernate SQL formatter.</li>
-      </ul>
-     </p>
+      <p><b>v1.0.2</b>
+        <ul>
+          <li>Fix Bug: Params setting is not functional.</li>
+        </ul>
+      </p>
 
-     <p><b>v1.0</b>
-      <ul>
-        <li>Basic function of extracting one executable sql at a time from mybatis logs.</li>
-      </ul>
-     </p>
-    ]]>
-    </change-notes>
+      <p><b>v1.0.1</b>
+        <ul>
+          <li>Using Hibernate SQL formatter.</li>
+        </ul>
+      </p>
 
-    <change-notes><![CDATA[
-     <p><b>v1.0.3</b>
-      <ul>
-        <li>Fix Bug: Crash when params contains "null".</li>
-      </ul>
-     </p>
-
-     <p><b>v1.0.2</b>
-      <ul>
-        <li>Fix Bug: Params setting is not functional.</li>
-      </ul>
-     </p>
-
-     <p><b>v1.0.1</b>
-      <ul>
-        <li>Using Hibernate SQL formatter.</li>
-      </ul>
-     </p>
-
-     <p><b>v1.0</b>
-      <ul>
-        <li>Basic function of extracting one executable sql at a time from mybatis logs.</li>
-      </ul>
-     </p>
+      <p><b>v1.0</b>
+        <ul>
+          <li>Basic function of extracting one executable sql at a time from mybatis logs.</li>
+        </ul>
+      </p>
     ]]>
     </change-notes>
 
