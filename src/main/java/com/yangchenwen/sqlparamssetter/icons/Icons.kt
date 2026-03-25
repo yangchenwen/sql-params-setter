@@ -1,4 +1,4 @@
-package icons
+package com.yangchenwen.sqlparamssetter.icons
 
 import com.intellij.openapi.util.IconLoader
 import javax.swing.Icon
@@ -10,5 +10,5 @@ import javax.swing.Icon
 object Icons {
 
     @JvmField
-    val PluginIcon: Icon = IconLoader.getIcon("/icon/pluginIcon.svg", Icons.javaClass)
+    val PluginIcon: Icon = IconLoader.getIcon("/icon/pluginIcon.svg", Icons::class.java.classLoader)
 }

@@ -1,0 +1,30 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>com.yangchenwen.sqlparamssetter</id>
+    <name>SQL Params Setter</name>
+    <version>1.2.0</version>
+    <vendor email="ads8528@163.com" url="https://github.com/yangchenwen/sql-params-setter">yangchenwen</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <resource-bundle>messages.SqlParamsSetterBundle</resource-bundle>
+
+    <!-- please see https://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/plugin_compatibility.html
+         on how to target different products -->
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add your extensions here -->
+        <notificationGroup id="SqlParamsSetter.NotificationGroup" displayType="BALLOON" isLogByDefault="true" key="SqlParamsSetter.NotificationGroup"/>
+    </extensions>
+
+    <actions>
+        <!-- Add your actions here -->
+        <action id="actions.PreparedSqlParamsSetterAction" class="com.yangchenwen.sqlparamssetter.actions.PreparedSqlParamsSetterAction"
+                text="SQL Params Setter" icon="com.yangchenwen.sqlparamssetter.icons.Icons.PluginIcon">
+            <add-to-group group-id="ConsoleEditorPopupMenu" anchor="first"/>
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
